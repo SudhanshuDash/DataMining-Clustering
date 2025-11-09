@@ -1,7 +1,7 @@
 # README: Clustering Techniques Using Wine Dataset
 
 ## Purpose of the Lab
-The purpose of this lab is to explore and compare two clustering algorithms — **K-Means** and **K-Medoids** — using the Wine Dataset from the `sklearn` library. The objective is to understand the fundamental differences between these clustering methods, evaluate their performance using metrics such as **Silhouette Score** and **Adjusted Rand Index (ARI)**, and visualize the resulting cluster structures.
+The purpose of this lab is to explore and compare two clustering algorithms **K-Means** and **K-Medoids** using the Wine Dataset from the `sklearn` library. The objective is to understand the fundamental differences between these clustering methods, evaluate their performance using metrics such as **Silhouette Score** and **Adjusted Rand Index (ARI)**, and visualize the resulting cluster structures.
 
 ## Key Insights from Results
 - **K-Means** tends to perform efficiently and produces compact, spherical clusters when data is well-scaled and continuous.  
